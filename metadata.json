@@ -1,0 +1,6 @@
+{
+  "name": "Griya Sari Asih — Kos Putri Sarijadi Bandung",
+  "description": "Landing page neubrutalism minimalis untuk Kos Putri Griya Sari Asih di Sarijadi, Sukasari, Bandung. Nyaman, aman, strategis dekat UPI, Polban, dan Maranatha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
